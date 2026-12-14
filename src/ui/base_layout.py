@@ -55,20 +55,31 @@ def style_base_layout():
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 3.5rem !important;
                 line-height: 1.1 !important;
-                margin-bottom:0rem !important;
+                margin-bottom: 0 !important;
+                color: #E0E3FF !important;
             }
-                
 
             h2 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 2rem !important;
-                line-height:0.9 !important;
-                margin-bottom:0rem !important;
+                line-height: 0.9 !important;
+                margin-bottom: 0 !important;
                 color: #2F2D2B !important;
             }
-                
+
+            /* Dashboard Logo Brand */
+            #snapclass-dashboard-brand {
+                font-family: 'Climate Crisis', sans-serif !important;
+                font-size: 2.2rem !important;
+                line-height: 0.85 !important;
+                color: #5865F2 !important;
+                -webkit-text-fill-color: #5865F2 !important;
+                margin: 0 !important;
+            }
+
             h3, h4, p {
-                font-family: 'Outfit', sans-serif;    
+                font-family: 'Outfit', sans-serif;
+                color: #333333;
             }
                 
 
