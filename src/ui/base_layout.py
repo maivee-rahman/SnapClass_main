@@ -68,8 +68,6 @@ def style_base_layout():
         .stApp h1,
         .stApp h2 {
             font-family: 'Climate Crisis', sans-serif !important;
-            color: #2F2D2B !important;
-            -webkit-text-fill-color: #2F2D2B !important;
         }
 
         .stApp h1 {
@@ -210,6 +208,18 @@ def style_base_layout():
 
         .stApp div[data-testid="stButton"] button:hover {
             transform: scale(1.03);
+        }
+
+        /* HOME LOGO COLOR */
+        .stApp h1#snapclass-home-brand {
+            color: #E0E3FF !important;
+            -webkit-text-fill-color: #E0E3FF !important;
+        }
+
+        /* DASHBOARD LOGO COLOR */
+        .stApp h2#snapclass-dashboard-brand {
+            color: #5865F2 !important;
+            -webkit-text-fill-color: #5865F2 !important;
         }
 
         </style>
