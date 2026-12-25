@@ -5,7 +5,7 @@ SnapClass is an AI-powered attendance management system designed to simplify cla
 
 Built with Python and Streamlit, the project explores how AI/ML technologies can solve everyday problems in education by making attendance tracking faster, smarter, and more convenient.
 
-## ✨ Key Features
+##  Key Features
 
 - **Face Recognition:** Identify registered students using facial embeddings.
 - **Voice Recognition:** Support voice-based attendance using voice embeddings.
@@ -14,7 +14,7 @@ Built with Python and Streamlit, the project explores how AI/ML technologies can
 - **Subject Management:** Create, share, and enroll in subjects using subject codes.
 - **Attendance Analytics:** Track attendance records and visualize student participation.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -27,7 +27,7 @@ Built with Python and Streamlit, the project explores how AI/ML technologies can
 | Data Processing | NumPy, Pandas |
 | Security | bcrypt |
 
-## 🚀 Getting Started
+##  Getting Started
 
 **1. Clone the repository**
 ```bash
@@ -50,7 +50,7 @@ Add your Supabase credentials to `.streamlit/secrets.toml`.
 streamlit run app.py
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 SnapClass_main/
@@ -68,7 +68,7 @@ SnapClass_main/
 └── .gitignore
 ```
 
-## 🎯 Project Motivation
+##  Project Motivation
 
 As an aspiring AI/ML engineer, I believe artificial intelligence becomes truly valuable when applied to practical problems.
 
@@ -76,14 +76,14 @@ SnapClass is part of my journey of exploring machine learning, computer vision, 
 
 This project is a continuous learning experience, and I am actively improving its functionality, performance, and user experience.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Smarter attendance analytics and reporting.
 - Improved face and voice recognition accuracy.
 - Enhanced authentication and data protection.
 - Cloud deployment and improved scalability.
 
-## 👨‍💻 Developer
+##  Developer
 
 **Maivee Rahman**
 
