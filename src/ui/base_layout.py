@@ -210,17 +210,17 @@ def style_base_layout():
             transform: scale(1.03);
         }
 
-        /* HOME LOGO COLOR */
-        .stApp h1#snapclass-home-brand {
+        /* HOME SNAP CLASS */
+        #snapclass-home-brand {
             color: #E0E3FF !important;
             -webkit-text-fill-color: #E0E3FF !important;
         }
 
-        /* DASHBOARD LOGO COLOR */
-        .stApp h2#snapclass-dashboard-brand {
+        /* DASHBOARD SNAP CLASS */
+        #snapclass-dashboard-brand {
             color: #5865F2 !important;
             -webkit-text-fill-color: #5865F2 !important;
-        }
+}
 
         </style>
     """, unsafe_allow_html=True)
