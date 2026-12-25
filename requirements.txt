@@ -19,3 +19,5 @@ librosa
 torch
 scipy
 webrtcvad-wheels
+
+resemblyzer==0.1.4
