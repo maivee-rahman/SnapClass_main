@@ -220,7 +220,19 @@ def style_base_layout():
         #snapclass-dashboard-brand {
             color: #5865F2 !important;
             -webkit-text-fill-color: #5865F2 !important;
-}
+        }
+
+        /* DASHBOARD SNAP CLASS BRAND */
+        #snapclass-dashboard-brand {
+            display: block;
+            font-family: 'Climate Crisis', sans-serif !important;
+            font-size: 2.2rem !important;
+            line-height: 0.85 !important;
+            color: #5865F2 !important;
+            -webkit-text-fill-color: #5865F2 !important;
+            margin: 0 !important;
+            text-align: left !important;
+        }
 
         </style>
     """, unsafe_allow_html=True)
